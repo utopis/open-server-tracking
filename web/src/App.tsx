@@ -87,7 +87,7 @@ export function App() {
   const isDemo = health ? health.is_demo_mode || health.is_demo_data : true;
 
   return (
-    <div className="min-h-screen flex flex-col lg:flex-row bg-obsidian-bg text-obsidian-text">
+    <div className="min-h-screen flex flex-col lg:flex-row text-obsidian-text">
       <Sidebar
         route={route}
         onNavigate={navigate}

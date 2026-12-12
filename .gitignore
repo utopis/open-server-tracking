@@ -20,6 +20,8 @@ data/*.duckdb
 data/*.duckdb*
 data/*.db
 data/*.db-*
+*.db
+*.sqlite*
 
 # Secrets & environment
 .env
